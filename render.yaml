@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: vino-veritas-api
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn app:app"
+    rootDir: vino-veritas-api/
